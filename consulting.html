@@ -11,6 +11,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png" />
 <link rel="apple-touch-icon" sizes="192x192" href="/images/favicon-192.png" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="세인트폴국제학교입학 | 대치동 국제학교 입학 컨설팅 — 글로벌스카이" />
 <meta property="og:description" content="세인트폴대치아카데미 공식 파트너 입학 컨설팅. 비인가국제학교, 미국학력인정 미국식 중고등학교과정." />
@@ -28,15 +29,14 @@
 }
 </script>
 <style>
-  @font-face { font-family: 'BMDoHyeon'; src: url('https://cdn.jsdelivr.net/gh/fonts-archive/BMDOHYEON/BMDOHYEON.woff2') format('woff2'); font-weight:normal; font-style:normal; font-display:swap; }
   :root {
-    --font-body: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; --font-display: 'BMDoHyeon', "Pretendard Variable", "Pretendard", "Malgun Gothic", sans-serif;
-    --bg: #E6F4FC; --bg-alt: #D3EAFA; --surface: #FFFFFF; --surface-2: #EAF5FC;
-    --ink: #1A1A1A; --ink-muted: #414C57; --ink-faint: #667079;
-    --border: #E4EBF0; --border-strong: #CEDAE1;
-    --sky: #4FA8E8; --sky-deep: #2E7FC4; --sky-wash: #EAF5FF; --pink: #FF2D87; --pink-wash: #FFE3F0;
-    --yellow: #FFD400; --yellow-ink: #3A2900; --red: #E8382D;
-    --card-white: #FFFFFF; --card-pink: #FFE1F1; --card-yellow: #FFF3C2; --card-green: #E7F6C6; --card-purple: #ECE3FF; --card-peach: #FFE7D6;
+    --font-body: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; --font-display: 'Noto Serif KR', "Pretendard Variable", "Pretendard", "Malgun Gothic", serif;
+    --bg: #F7F4EC; --bg-alt: #EFEAD9; --surface: #FFFFFF; --surface-2: #F3EFE4;
+    --ink: #1A1A1A; --ink-muted: #4A4F58; --ink-faint: #767B84;
+    --border: #E6E1D2; --border-strong: #D9D2BE;
+    --sky: #0D1226; --sky-deep: #0D1226; --sky-wash: #F3EADB; --pink: #8A6A2E; --pink-wash: #F3EADB;
+    --yellow: #C8A84B; --yellow-ink: #1A1406; --red: #7A2F2F;
+    --card-white: #0D1226; --card-pink: #7A2F2F; --card-yellow: #8A6A2E; --card-green: #1F6B5C; --card-purple: #5C3A73; --card-peach: #2C4A6E;
   }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-body); line-height:1.7; word-break:keep-all; overflow-wrap:break-word; overflow-x:hidden; }
@@ -71,30 +71,40 @@
   h2 { font-size:1.4rem; margin-bottom:16px; }
   .partner-note { display:flex; gap:10px; padding:16px 18px; background:rgba(201,164,92,.1); border:1px solid var(--consult-gold-line); border-radius:12px; font-size:.9rem; color:var(--consult-cream-dim); margin-top:26px; position:relative; }
   .partner-note strong { color:var(--consult-gold); }
-  .fact-card { border:2px solid var(--border-strong); border-radius:18px; background:var(--card-yellow); padding:26px; margin-bottom:14px; }
+  .fact-card { border-radius:18px; padding:26px; margin-bottom:14px; box-shadow:0 6px 18px rgba(13,18,38,.14); color:#f3efe3; }
+  .fact-card:nth-of-type(3n+1) { background:#0D1226; }
+  .fact-card:nth-of-type(3n+2) { background:#7A2F2F; }
+  .fact-card:nth-of-type(3n+3) { background:#1F6B5C; }
+  .fact-card h3 { color:#f3efe3; }
+  .fact-card .source-note { color:rgba(243,239,227,.85); }
   .fact-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px; }
   @media (max-width:640px){ .fact-grid{ grid-template-columns:1fr; } }
-  .fact-row { display:flex; gap:10px; background:rgba(255,255,255,.65); border-radius:12px; padding:12px 16px; font-size:.9rem; }
-  .fact-row .k { font-weight:700; color:var(--ink-muted); min-width:100px; flex:none; }
+  .fact-row { display:flex; gap:10px; background:rgba(255,255,255,.14); border-radius:12px; padding:12px 16px; font-size:.9rem; color:#f3efe3; }
+  .fact-row .k { font-weight:700; color:#ffd27a; min-width:100px; flex:none; }
   .subject-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
   @media (max-width:880px){ .subject-grid{ grid-template-columns:repeat(2,1fr);} }
   @media (max-width:560px){ .subject-grid{ grid-template-columns:1fr;} }
-  .subject-card { background:#fff; border:2px solid var(--border-strong); border-radius:16px; padding:20px; }
-  .subject-card h3 { font-size:1.02rem; }
+  .subject-card { border-radius:16px; padding:20px; box-shadow:0 6px 18px rgba(13,18,38,.14); color:#f3efe3; }
+  .subject-card:nth-child(4n+1) { background:#0D1226; }
+  .subject-card:nth-child(4n+2) { background:#7A2F2F; }
+  .subject-card:nth-child(4n+3) { background:#8A6A2E; }
+  .subject-card:nth-child(4n+4) { background:#1F6B5C; }
+  .subject-card h3 { font-size:1.02rem; color:#f3efe3; }
   .subject-card .tags { margin-top:10px; display:flex; flex-wrap:wrap; gap:6px; padding:0; list-style:none; }
-  .subject-card .tags li { font-size:.76rem; font-weight:600; background:var(--surface-2); color:var(--ink-muted); border-radius:999px; padding:4px 9px; }
+  .subject-card .tags li { font-size:.76rem; font-weight:600; background:rgba(255,255,255,.18); color:#fff; border-radius:999px; padding:4px 9px; }
   .card-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
   @media (max-width:880px) { .card-grid { grid-template-columns:repeat(2,1fr); } }
   @media (max-width:560px) { .card-grid { grid-template-columns:1fr; } }
-  .pop-card { background:#fff; border:2px solid var(--border-strong); border-radius:16px; padding:20px; }
-  .pop-card:nth-child(4n+1) { background:var(--card-white); }
-  .pop-card:nth-child(4n+2) { background:var(--card-pink); }
-  .pop-card:nth-child(4n+3) { background:var(--card-yellow); }
-  .pop-card:nth-child(4n+4) { background:var(--card-green); }
-  .pop-card p { margin-top:8px; color:var(--ink); font-weight:600; font-size:.92rem; }
+  .pop-card { border-radius:16px; padding:20px; box-shadow:0 6px 18px rgba(13,18,38,.14); color:#f3efe3; }
+  .pop-card:nth-child(4n+1) { background:#0D1226; }
+  .pop-card:nth-child(4n+2) { background:#7A2F2F; }
+  .pop-card:nth-child(4n+3) { background:#8A6A2E; }
+  .pop-card:nth-child(4n+4) { background:#1F6B5C; }
+  .pop-card h3 { color:#f3efe3; }
+  .pop-card p { margin-top:8px; color:rgba(243,239,227,.85); font-weight:600; font-size:.92rem; }
   .sticker { width:44px; height:44px; border-radius:14px; background:#fff; border:3px solid var(--ink); display:flex; align-items:center; justify-content:center; font-size:1.3rem; box-shadow:3px 3px 0 rgba(0,0,0,.15); flex:none; margin-bottom:10px; }
-  .mini-cta { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; background:var(--sky-wash); border:2px solid var(--sky); border-radius:18px; padding:24px; margin-top:36px; }
-  .mini-cta h3 { font-size:1.2rem; padding-left:0; }
+  .mini-cta { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; background:var(--pink-wash); border:2px solid var(--yellow); border-radius:18px; padding:24px; margin-top:36px; }
+  .mini-cta h3 { font-size:1.2rem; padding-left:0; color:var(--ink); }
   .mini-cta h3::before { content:none; }
   .mini-cta p { margin-top:6px; color:var(--ink-muted); }
   .source-note { font-size:.82rem; color:var(--ink-faint); margin-top:8px; }
@@ -172,14 +182,14 @@
   <section>
     <h2>교육과정 상세 (Course Descriptions)</h2>
     <div class="subject-grid">
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">언어영역</h3><ul class="tags"><li>ESL</li><li>American Literature</li><li>World Literature</li><li>English Composition</li><li>Speech</li></ul></div>
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">수리영역</h3><ul class="tags"><li>Algebra</li><li>Geometry</li><li>Pre-Calculus</li><li>Calculus</li></ul></div>
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">과학영역</h3><ul class="tags"><li>Earth Science</li><li>Chemistry</li><li>Physics</li><li>Biology</li><li>Health</li></ul></div>
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">사회영역</h3><ul class="tags"><li>Geography</li><li>Civics</li><li>U.S. History</li><li>World History</li><li>Economics</li><li>Sociology</li><li>Public International Law</li></ul></div>
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">외국어영역</h3><ul class="tags"><li>Chinese</li><li>Spanish</li><li>French</li></ul></div>
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">예술영역</h3><ul class="tags"><li>Drawing</li><li>Dance</li><li>Drama</li><li>Music</li></ul></div>
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">체육영역</h3><ul class="tags"><li>General PE</li><li>Bowling</li><li>Swimming</li></ul></div>
-      <div class="subject-card" style="border-top:4px solid #7A1F1F;"><h3 style="color:#7A1F1F;">컴퓨터영역</h3><ul class="tags"><li>Intro to Computers</li><li>MS Office</li></ul></div>
+      <div class="subject-card"><h3>언어영역</h3><ul class="tags"><li>ESL</li><li>American Literature</li><li>World Literature</li><li>English Composition</li><li>Speech</li></ul></div>
+      <div class="subject-card"><h3>수리영역</h3><ul class="tags"><li>Algebra</li><li>Geometry</li><li>Pre-Calculus</li><li>Calculus</li></ul></div>
+      <div class="subject-card"><h3>과학영역</h3><ul class="tags"><li>Earth Science</li><li>Chemistry</li><li>Physics</li><li>Biology</li><li>Health</li></ul></div>
+      <div class="subject-card"><h3>사회영역</h3><ul class="tags"><li>Geography</li><li>Civics</li><li>U.S. History</li><li>World History</li><li>Economics</li><li>Sociology</li><li>Public International Law</li></ul></div>
+      <div class="subject-card"><h3>외국어영역</h3><ul class="tags"><li>Chinese</li><li>Spanish</li><li>French</li></ul></div>
+      <div class="subject-card"><h3>예술영역</h3><ul class="tags"><li>Drawing</li><li>Dance</li><li>Drama</li><li>Music</li></ul></div>
+      <div class="subject-card"><h3>체육영역</h3><ul class="tags"><li>General PE</li><li>Bowling</li><li>Swimming</li></ul></div>
+      <div class="subject-card"><h3>컴퓨터영역</h3><ul class="tags"><li>Intro to Computers</li><li>MS Office</li></ul></div>
     </div>
   </section>
 
